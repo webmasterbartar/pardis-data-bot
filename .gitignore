@@ -1,0 +1,15 @@
+node_modules/
+.env
+*.log
+.DS_Store
+dist/
+temp/
+downloads/
+processed-images/
+*.jpg
+*.jpeg
+*.png
+*.webp
+.vscode/
+.idea/
+

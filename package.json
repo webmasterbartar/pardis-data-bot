@@ -1,0 +1,29 @@
+{
+  "name": "pardis-data-bot",
+  "version": "1.0.0",
+  "description": "WordPress Scraper & Publisher Bot with AI Content Generation",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [
+    "scraper",
+    "wordpress",
+    "woocommerce",
+    "openai",
+    "puppeteer"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer": "^21.6.1",
+    "axios": "^1.6.5",
+    "sharp": "^0.33.2",
+    "openai": "^4.24.1",
+    "dotenv": "^16.3.1",
+    "form-data": "^4.0.0"
+  }
+}
+
